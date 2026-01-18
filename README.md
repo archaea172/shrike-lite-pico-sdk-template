@@ -2,12 +2,16 @@
 
 [shrike-lite](https://github.com/vicharak-in/shrike/tree/main) を pico-sdk で動かすためのテンプレートです。
 
+## 前提
+- vscode拡張のpico sdkを使用しています
+- uvを使用します
+
 ## 使い方
 ### 1. バイナリファイルを作成
 [こちらのページ](https://github.com/vicharak-in/shrike/blob/main/docs/generating_your_first_bitstream.md) に従ってバイナリファイルを作成します。
 
 ### 2. ヘッダーファイルに変換
-1. `ffpga/build/bitstream/` にある `FPGA_bitstream_MCU.bin` を、このプロジェクトの `assets/` にコピーします。
+1. 上の手順のプロジェクトの`ffpga/build/bitstream/` にある `FPGA_bitstream_MCU.bin` を、このプロジェクトの `assets/` にコピーします。
 2. 次のコマンドでヘッダーに変換します。
 
 windows
